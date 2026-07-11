@@ -1,4 +1,4 @@
-# 📊 Stock Portfolio Tracker
+# Stock Portfolio Tracker
 
 A simple Python program to track your stock portfolio.  
 It allows you to enter stock symbols, quantities, and then calculates the total value of your investments.  
@@ -6,7 +6,7 @@ Finally, it generates a **CSV report** of your portfolio.
 
 ---
 
-## 🚀 Features
+##  Features
 - Predefined stock prices for popular companies (AAPL, TSLA, GOOGL, MSFT, AMZN).
 - Add multiple stock entries interactively.
 - Portfolio summary with total value.
@@ -15,7 +15,7 @@ Finally, it generates a **CSV report** of your portfolio.
 
 ---
 
-## 📂 Project Structure
+##  Project Structure
 📁 Stock-Portfolio-Tracker
 ┣ 📄 portfolio.py # Main Python script
 ┣ 📄 Portfolio_Summary.csv (generated after running)
@@ -24,13 +24,13 @@ Finally, it generates a **CSV report** of your portfolio.
 
 ---
 
-## 🛠️ Requirements
+##  Requirements
 - Python 3.x
 - No external libraries required (only uses built-in `csv` module).
 
 ---
 
-## ▶️ How to Run
+## How to Run
 1. Clone this repository:
    ```bash
    git clone https://github.com/your-username/Stock-Portfolio-Tracker.git
@@ -60,7 +60,7 @@ The total is: 2607.31
 ----------------------------------------
 
 
-   ##💡 Future Improvements
+   ## Future Improvements
 
 Fetch real-time stock prices using an API.
 
