@@ -68,7 +68,6 @@ Add user authentication for saving multiple portfolios.
 
 Create a web version with Flask or Django.
    
-   it can be improved in future...
 
    
    
